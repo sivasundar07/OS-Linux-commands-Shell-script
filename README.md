@@ -1132,16 +1132,14 @@ else
 echo "Usage: badtest1 a b"
 fi
 ```
-## OUTPUT
-
-
-
- ./funcex.sh 
+./funcex.sh 
 
  
  ./funcex.sh 1 2
+## OUTPUT
 
  
+
 
 cat argshift.sh
 ```bash
@@ -1243,6 +1241,7 @@ else
 fi
 ```
 ## OUTPUT 
+
 
 
 # RESULT:
