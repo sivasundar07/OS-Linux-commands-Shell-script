@@ -1138,7 +1138,8 @@ fi
  ./funcex.sh 1 2
 ## OUTPUT
 
- 
+ <img width="502" height="210" alt="630004644-ead5ecf8-e5fa-4e5b-91d3-cbddc7b0068f" src="https://github.com/user-attachments/assets/96078fcd-b762-48e3-96bc-d4208b218107" />
+
 
 
 cat argshift.sh
@@ -1153,7 +1154,9 @@ $ chmod 777 argshift.sh
 
 ## OUTPUT
 $ ./argshift.sh 1 2 3
- 
+
+ <img width="309" height="127" alt="630005128-4dee4714-aa72-4d2f-98d0-7cc91205629c" src="https://github.com/user-attachments/assets/36f4df68-5124-4603-83ed-bee1512d8c83" />
+
  cat argshift1.sh
 ```bash
  #/bin/bash 
@@ -1169,6 +1172,9 @@ done
 ```
 $ chmod 777 argshift.sh
 ## OUTPUT
+
+<img width="486" height="172" alt="630005439-dcc57f64-f595-4024-8914-0ea759dcde9e" src="https://github.com/user-attachments/assets/ab516eb9-6d91-46a6-bfe1-d879189a3748" />
+
 $ ./argshift.sh 1 2 3
  
 cat argshift.sh
@@ -1182,6 +1188,9 @@ done
 set +x
 ```
 ## OUTPUT
+
+<img width="665" height="462" alt="630006316-09ff7b62-33f8-49de-a73a-81aa5d134467" src="https://github.com/user-attachments/assets/3cb1874e-af3b-4ff8-9e7f-23e6db9a9ab0" />
+
  ./argshift.sh 1 2 3
  
  
@@ -1214,7 +1223,9 @@ ubcdfghj
 ```
 awk -f nc.awk data.dat
 ## OUTPUT 
- 
+
+ <img width="472" height="381" alt="630006750-41aee01c-ddae-4604-8dc6-ea7e392d3c16" src="https://github.com/user-attachments/assets/2521d982-9b0c-4755-96fe-1b2595451e98" />
+
 cat > palindrome.sh
 ```bash
 #num=545
@@ -1242,6 +1253,7 @@ fi
 ```
 ## OUTPUT 
 
+<img width="590" height="185" alt="630007348-ac9c13f5-8ad4-4f9d-9e84-ff7c2a6288a3" src="https://github.com/user-attachments/assets/6cfe8f48-f2b2-43fd-b50a-e895192e39bf" />
 
 
 # RESULT:
